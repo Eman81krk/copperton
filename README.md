@@ -30,7 +30,9 @@ This repository is a project page. The game's source code is not public.
 
 **Flyover of the city (Epic graphics):**
 
-[![Flyover of the city, Epic graphics (video, 20 s)](flyover-poster.jpg)](flyover.mp4)
+
+https://github.com/user-attachments/assets/395c4aa1-a2c2-4b30-b9d8-626efa390dd5
+
 
 **Your phone is the controller:**
 
