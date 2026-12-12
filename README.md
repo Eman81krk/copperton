@@ -31,6 +31,10 @@ This repository is a project page. The game's source code is not public.
 **Flyover of the city (Epic graphics):**
 
 
+https://github.com/user-attachments/assets/53ce17a5-cb25-4ac1-ac60-5f64f3784a85
+
+
+
 https://github.com/user-attachments/assets/395c4aa1-a2c2-4b30-b9d8-626efa390dd5
 
 
