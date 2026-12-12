@@ -4,7 +4,8 @@
 
 [Website](https://copperton.app) · Public release: **December 18, 2026** · Free · English and Polish
 
-![Copperton board](board.jpg)
+<img width="3840" height="2160" alt="copperton-epic-dzien-3840x2160 (13)" src="https://github.com/user-attachments/assets/27fa9b3d-ef60-4178-85cd-55fd1bbcc788" />
+
 
 Copperton is a board game about buying land, building and collecting rent in a living 1920s city. The board is rendered in 3D on a shared screen (a computer, ideally connected to a TV). Every player scans a QR code and plays from the phone browser. No app to install.
 
