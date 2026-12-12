@@ -32,7 +32,7 @@ This repository is a project page. The game's source code is not public.
 | <img src="epic-4.jpg" width="300" alt="Town Hall and the tram"><br>Town Hall and the tram | <img src="epic-5.jpg" width="300" alt="The bank"><br>The bank | <img src="epic-6.jpg" width="300" alt="Merchants' Palace"><br>Merchants' Palace |
 | <img src="epic-7.jpg" width="300" alt="Skyline with the tram"><br>Skyline with the tram | <img src="epic-8.jpg" width="300" alt="The city at night"><br>The city at night | <img src="epic-9.jpg" width="300" alt="The harbour at night"><br>The harbour at night |
 
-**In the game:**
+**In the game (lower graphics level, not Epic):**
 
 | | |
 |:---:|:---:|
